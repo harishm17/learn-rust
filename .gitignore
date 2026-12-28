@@ -1,0 +1,3 @@
+target/
+# rustc output without Cargo
+projects/hello_world/main
